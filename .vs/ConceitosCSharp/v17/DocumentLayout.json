@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|c:\\users\\heloisa.jacobi\\documents\\rocketseat\\conceitoscsharp\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|solutionrelative:data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|c:\\users\\heloisa.jacobi\\documents\\rocketseat\\conceitoscsharp\\caracter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|solutionrelative:caracter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|c:\\users\\heloisa.jacobi\\documents\\rocketseat\\conceitoscsharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|c:\\users\\heloisa.jacobi\\documents\\rocketseat\\conceitoscsharp\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|solutionrelative:veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|c:\\users\\heloisa.jacobi\\documents\\rocketseat\\conceitoscsharp\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|solutionrelative:usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|c:\\users\\heloisa.jacobi\\documents\\rocketseat\\conceitoscsharp\\operacaomatematica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAFEAB2-94F8-4A01-8099-ADAD0D450C54}|ConceitosCSharp.csproj|solutionrelative:operacaomatematica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 227,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Data.cs",
+              "DocumentMoniker": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Data.cs",
+              "RelativeDocumentMoniker": "Data.cs",
+              "ToolTip": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Data.cs",
+              "RelativeToolTip": "Data.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:50:03.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Caracter.cs",
+              "DocumentMoniker": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Caracter.cs",
+              "RelativeDocumentMoniker": "Caracter.cs",
+              "ToolTip": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Caracter.cs",
+              "RelativeToolTip": "Caracter.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:49:11.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Veiculo.cs",
+              "DocumentMoniker": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Veiculo.cs",
+              "RelativeDocumentMoniker": "Veiculo.cs",
+              "ToolTip": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Veiculo.cs",
+              "RelativeToolTip": "Veiculo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAA+wA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:47:46.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OperacaoMatematica.cs",
+              "DocumentMoniker": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\OperacaoMatematica.cs",
+              "RelativeDocumentMoniker": "OperacaoMatematica.cs",
+              "ToolTip": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\OperacaoMatematica.cs",
+              "RelativeToolTip": "OperacaoMatematica.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:47:14.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Usuario.cs",
+              "RelativeDocumentMoniker": "Usuario.cs",
+              "ToolTip": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Usuario.cs",
+              "RelativeToolTip": "Usuario.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:46:28.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\heloisa.jacobi\\Documents\\Rocketseat\\ConceitosCSharp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:45:37.793Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\bin\Debug\net8.0\ConceitosCSharp.exe
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\bin\Debug\net8.0\ConceitosCSharp.deps.json
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\bin\Debug\net8.0\ConceitosCSharp.runtimeconfig.json
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\bin\Debug\net8.0\ConceitosCSharp.dll
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\bin\Debug\net8.0\ConceitosCSharp.pdb
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ConceitosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ConceitosCSharp.AssemblyInfoInputs.cache
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ConceitosCSharp.AssemblyInfo.cs
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ConceitosCSharp.csproj.CoreCompileInputs.cache
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ConceitosCSharp.sourcelink.json
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ConceitosCSharp.dll
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\refint\ConceitosCSharp.dll
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ConceitosCSharp.pdb
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ConceitosCSharp.genruntimeconfig.cache
+C:\Users\heloisa.jacobi\Documents\Rocketseat\Conceitos-C-\ConceitosCSharp\obj\Debug\net8.0\ref\ConceitosCSharp.dll
